@@ -1,4 +1,4 @@
-<img width="1118" height="1095" alt="image" src="https://github.com/user-attachments/assets/4d815d4f-12ad-4914-99d8-ccde199feb0b" />
+<img width="1118" height="1095" alt="image" src="https://static.wikia.nocookie.net/phighting/images/c/cd/Classrenderkatana.png/revision/latest/thumbnail/width/360/height/360?cb=20250730231514" />
 
 
 <!--
